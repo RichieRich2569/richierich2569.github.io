@@ -1,2 +1,6 @@
-# richierich2569.github.io
-Home of Richard Marques's apps and research projects. Contains product pages, support and privacy policies.
+# RichieRich2569.github.io
+
+Personal website: apps, support pages and privacy policies.
+
+- `/` — home and app list
+- `/multilingual-flashcards/` — Multilingual Flashcards, with its privacy policy
